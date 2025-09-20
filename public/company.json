@@ -1,0 +1,141 @@
+[
+  {
+    "id": 1,
+    "name": "Apple",
+    "ticker": "AAPL",
+    "logo_url": "https://www.apple.com/ac/structured-data/images/knowledge_graph_logo.png?202310111559",
+    "industry": "Technology, Consumer Electronics, Software",
+    "headquarters": "Cupertino, California, USA",
+    "founded_year": 1976,
+    "short_description": "A multinational technology company known for designing, manufacturing, and marketing consumer electronics, software, and online services.",
+    "top_products": ["iPhone", "Mac", "iPad", "Apple Watch"],
+    "market_cap_usd": "3.64 trillion"
+  },
+  {
+    "id": 2,
+    "name": "Microsoft",
+    "ticker": "MSFT",
+    "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Microsoft_logo.svg/1200px-Microsoft_logo.svg.png",
+    "industry": "Technology, Software, Cloud Computing",
+    "headquarters": "Redmond, Washington, USA",
+    "founded_year": 1975,
+    "short_description": "A global technology corporation that develops, manufactures, licenses, supports, and sells computer software, consumer electronics, and personal computers.",
+    "top_products": ["Windows", "Office 365", "Azure", "Xbox"],
+    "market_cap_usd": "3.82 trillion"
+  },
+  {
+    "id": 3,
+    "name": "Google",
+    "ticker": "GOOGL",
+    "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/1200px-Google_%22G%22_logo.svg.png",
+    "industry": "Technology, Internet, Search",
+    "headquarters": "Mountain View, California, USA",
+    "founded_year": 1998,
+    "short_description": "A multinational technology conglomerate focused on online advertising, search engine technology, cloud computing, and computer software.",
+    "top_products": ["Google Search", "Android", "YouTube", "Chrome"],
+    "market_cap_usd": "3.05 trillion"
+  },
+  {
+    "id": 4,
+    "name": "Amazon",
+    "ticker": "AMZN",
+    "logo_url": "https://static.vecteezy.com/system/resources/previews/014/018/563/non_2x/amazon-logo-on-transparent-background-free-vector.jpg",
+    "industry": "E-commerce, Cloud Computing, Retail",
+    "headquarters": "Seattle, Washington, USA",
+    "founded_year": 1994,
+    "short_description": "A multinational technology company focusing on e-commerce, cloud computing, digital streaming, and artificial intelligence.",
+    "top_products": [
+      "Amazon.com",
+      "Amazon Web Services (AWS)",
+      "Kindle",
+      "Prime"
+    ],
+    "market_cap_usd": "2.47 trillion"
+  },
+  {
+    "id": 5,
+    "name": "Meta Platforms",
+    "ticker": "META",
+    "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Meta-Logo.png/1200px-Meta-Logo.png",
+    "industry": "Technology, Social Media",
+    "headquarters": "Menlo Park, California, USA",
+    "founded_year": 2004,
+    "short_description": "A technology conglomerate focused on social networking, virtual reality, and online advertising.",
+    "top_products": ["Facebook", "Instagram", "WhatsApp", "Oculus"],
+    "market_cap_usd": "1.96 trillion"
+  },
+  {
+    "id": 6,
+    "name": "NVIDIA",
+    "ticker": "NVDA",
+    "logo_url": "https://download.logo.wine/logo/Nvidia/Nvidia-Logo.wine.png",
+    "industry": "Technology, Semiconductors, AI",
+    "headquarters": "Santa Clara, California, USA",
+    "founded_year": 1993,
+    "short_description": "A global leader in the design and manufacture of graphics processing units (GPUs) for gaming and professional markets, as well as chipsets.",
+    "top_products": ["GeForce GPUs", "NVIDIA RTX", "Data Center GPUs", "CUDA"],
+    "market_cap_usd": "4.25 trillion"
+  },
+  {
+    "id": 7,
+    "name": "Tesla",
+    "ticker": "TSLA",
+    "logo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Tesla_logo.png",
+    "industry": "Automotive, Energy, Technology",
+    "headquarters": "Austin, Texas, USA",
+    "founded_year": 2003,
+    "short_description": "An American electric vehicle and clean energy company known for its electric cars, battery energy storage, and solar panels.",
+    "top_products": ["Model 3", "Model Y", "Tesla Powerwall", "Solar Roof"],
+    "market_cap_usd": "1.39 trillion"
+  },
+  {
+    "id": 8,
+    "name": "Samsung",
+    "ticker": "005930.KS",
+    "logo_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg",
+    "industry": "Technology, Electronics, Manufacturing",
+    "headquarters": "Suwon, South Korea",
+    "founded_year": 1938,
+    "short_description": "A South Korean multinational manufacturing conglomerate that produces a wide range of electronics, including smartphones, TVs, and appliances.",
+    "top_products": [
+      "Galaxy Series",
+      "QLED TVs",
+      "Semiconductor Chips",
+      "Refrigerators"
+    ],
+    "market_cap_usd": "522.85 billion"
+  },
+  {
+    "id": 9,
+    "name": "Intel",
+    "ticker": "INTC",
+    "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Intel_logo_%282006-2020%29.svg/960px-Intel_logo_%282006-2020%29.svg.png?20200807225939",
+    "industry": "Technology, Semiconductors",
+    "headquarters": "Santa Clara, California, USA",
+    "founded_year": 1968,
+    "short_description": "A multinational corporation and technology company that designs and manufactures semiconductor chips and microprocessors.",
+    "top_products": [
+      "Intel Core processors",
+      "Xeon processors",
+      "Optane memory",
+      "Solid State Drives (SSD)"
+    ],
+    "market_cap_usd": "105.21 billion"
+  },
+  {
+    "id": 10,
+    "name": "Netflix",
+    "ticker": "NFLX",
+    "logo_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg",
+    "industry": "Media, Entertainment, Streaming",
+    "headquarters": "Los Gatos, California, USA",
+    "founded_year": 1997,
+    "short_description": "A global streaming entertainment service that provides a vast library of films and television series through a subscription-based model.",
+    "top_products": [
+      "Netflix Streaming Service",
+      "Original Content",
+      "DVD-by-mail"
+    ],
+    "market_cap_usd": "521.37 billion"
+  }
+]
